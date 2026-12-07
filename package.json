@@ -38,6 +38,9 @@
       "last 1 safari version"
     ]
   },
+  "overrides": {
+    "websocket-driver": "0.8.2"
+  },
   "devDependencies": {
     "concurrently": "^5.2.0",
     "eslint": "^6.6.0",
